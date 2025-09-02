@@ -1,0 +1,388 @@
+
+/* Shared Styles */
+
+body {
+display: flex;
+min-height: 100vh;
+background-color: #f4f4f4;
+margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+width: 250px;
+background-color: #5469d4;
+color: white;
+padding: 20px;
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+.sidebar h3 {
+text-align: center;
+margin-bottom: 20px;
+font-size: 22px;
+}
+.sidebar a {
+display: block;
+padding: 8px 15px; /* Reduced padding for a more compact look */
+margin-bottom: 8px; /* Reduced margin between links */
+color: white;
+text-decoration: none;
+background-color: transparent;
+border-radius: 4px;
+font-weight: 500;
+transition: background-color 0.3s ease, transform 0.2s;
+}
+.sidebar a:hover, .sidebar a.active {
+background-color: #3b57a5;
+transform: translateX(5px);
+}
+.sidebar .btn {
+background-color: #e74c3c;
+border: none;
+color: white;
+text-align: center;
+padding: 8px 15px; /* Reduced padding for a more compact look */
+font-weight: 600;
+border-radius: 4px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+margin-top: 15px; /* Reduced space before logout button */
+}
+.sidebar .btn:hover {
+background-color: #c0392b;
+}
+
+/* Content */
+.content {
+flex-grow: 1;
+padding: 20px;
+margin: 20px;
+border-radius: 8px;
+background: white;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+margin-bottom: 20px;
+font-size: 26px;
+text-align: center;
+
+}
+.table {
+
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.table th, .table td {
+padding: 8px; /* Reduced padding for compact rows */
+text-align: center;
+border-bottom: 1px solid #ddd;
+transition: background-color 0.2s ease;
+font-size: 14px; /* Smaller font size for a more compact layout */
+}
+.table th {
+background-color: #5469d4;
+color: white;
+font-weight: 600;
+}
+.table tr:nth-child(even) {
+background-color: #f9f9f9;
+}
+.table tr:hover {
+background-color: #f1f1f1;
+}
+.checkbox, .checkbox-label {
+display: inline-block;
+margin-right: 10px;
+}
+.checkbox input {
+cursor: pointer;
+margin-right: 5px;
+transform: scale(0.8); /* Smaller checkboxes */
+}
+.select-all-checkbox {
+margin-bottom: 15px;
+}
+.custom-btn-group {
+display: flex;
+justify-content: flex-end;
+margin-top: 20px;
+}
+.custom-btn {
+background-color: #2ecc71;
+border: none;
+color: white;
+text-align: center;
+padding: 12px 20px;
+font-weight: 600;
+border-radius: 8px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+margin-left: 10px;
+min-width: 150px;
+}
+.custom-btn:hover {
+background-color: #27ae60;
+}
+.custom-btn-danger {
+background-color: #e74c3c;
+}
+.custom-btn-danger:hover {
+background-color: #c0392b;
+}
+
+.custom-btn-info {
+  background-color: #0334e5;
+  }
+  .custom-btn-info:hover {
+  background-color: #3658e0;
+  }
+
+
+/* Pagination Links */
+.pagination {
+display: flex;
+justify-content: center;
+margin-top: 20px;
+}
+
+.pagination a {
+background-color: #5469d4;
+color: white;
+padding: 8px 12px; /* Reduced padding */
+margin: 0 5px;
+border-radius: 5px;
+font-weight: 600;
+text-decoration: none;
+transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.pagination a:hover,
+.pagination a.active {
+background-color: #3b57a5;
+transform: scale(1.1);
+}
+
+.pagination a.disabled {
+background-color: #dcdcdc;
+color: #a0a0a0;
+cursor: not-allowed;
+}
+
+.pagination a.active {
+background-color: #2ecc71;
+font-weight: bold;
+}
+
+.pagination a:focus {
+outline: none;
+}
+
+/* Modal */
+.modal {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5);
+z-index: 1000;
+justify-content: center;
+align-items: center;
+}
+
+.modal-content {
+background-color: white;
+padding: 20px;
+border-radius: 8px;
+text-align: center;
+width: 90%;  /* Adjust this value to control the width */
+max-width: 400px;  /* Maximum width for the modal */
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#iframeModal .modal-content {
+background-color: white;
+padding: 20px;
+border-radius: 8px;
+text-align: center;
+width: 90%; /* Keeps it responsive */
+max-width: 700px; /* Increased the maximum width for the iframe modal */
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+#iframeModal iframe {
+width: 90%;  /* Makes the iframe fill the modal content */
+height: 400px; /* Adjust the height as needed */
+border: none;
+}
+
+.modal-content h3 {
+margin-bottom: 10px;
+}
+
+.modal-content p {
+margin-bottom: 20px;
+}
+
+.modal .btn-group {
+display: flex;
+justify-content: space-between;
+}
+
+.modal .btn {
+min-width: 120px;
+}
+.close {
+position: absolute;
+top: 10px;
+right: 15px;
+font-size: 20px;
+font-weight: bold;
+cursor: pointer;
+
+
+}
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+/* Sidebar */
+.sidebar {
+  width: 200px; /* Reduced width on smaller screens */
+  padding: 15px; /* Reduced padding */
+}
+.sidebar h3 {
+  font-size: 20px; /* Smaller font size */
+  margin-bottom: 15px; /* Adjusted spacing */
+}
+.sidebar a {
+  padding: 6px 10px; /* Reduced padding */
+  margin-bottom: 6px; /* Reduced margin between links */
+  font-size: 14px; /* Smaller font size */
+}
+.sidebar .btn {
+  padding: 6px 10px; /* Reduced padding for buttons */
+  font-size: 14px; /* Smaller font size */
+  margin-top: 10px; /* Reduced space */
+}
+
+/* Content Area */
+.content {
+  margin: 20px;
+  padding: 10px;
+}
+
+h2 {
+  font-size: 22px; /* Smaller heading size */
+  margin-bottom: 15px;
+}
+
+.table th, .table td {
+  font-size: 12px; /* Smaller text for table */
+  padding: 6px; /* Reduced padding for compact rows */
+}
+
+.table {
+  font-size: 12px; /* Adjusted font size */
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 15px; /* Adjusted padding */
+  font-size: 14px; /* Smaller font size */
+  margin-left: 5px; /* Reduced spacing between buttons */
+}
+.btn-group {
+  flex-direction: column; /* Stack buttons vertically */
+  align-items: center;
+}
+
+/* Pagination */
+.pagination a {
+  font-size: 12px; /* Smaller font size */
+  padding: 6px 10px; /* Reduced padding */
+}
+
+/* Modal */
+.modal-content {
+  width: 90%;
+  max-width: 90%; /* Adjust modal width */
+}
+.modal iframe {
+  width: 100%; /* Full width for iframe */
+  height: 300px; /* Reduced iframe height */
+}
+
+/* Close Button in Modal */
+.close {
+  font-size: 18px; /* Smaller font size for close button */
+}
+
+/* Select All Checkbox */
+.select-all-checkbox {
+  margin-bottom: 10px; /* Reduced margin */
+}
+}
+
+@media (max-width: 480px) {
+/* Adjustments for very small screens (mobile phones in portrait mode) */
+.sidebar {
+  width: 180px; /* Further reduced sidebar width */
+}
+.sidebar a {
+  padding: 5px 8px; /* Further reduced padding */
+  font-size: 12px; /* Smaller font size */
+}
+.sidebar .btn {
+  padding: 5px 8px; /* Adjusted button padding */
+  font-size: 12px; /* Smaller button font size */
+}
+
+/* Table adjustments */
+.table th, .table td {
+  padding: 5px; /* Further reduced padding */
+  font-size: 10px; /* Smaller font size */
+}
+
+/* Buttons in the content */
+.btn {
+  padding: 8px 12px; /* Adjusted padding */
+  font-size: 12px; /* Smaller font size */
+}
+.btn-group {
+  flex-direction: column;
+  align-items: center;
+}
+}
+
+@media print {
+  /* Hide unnecessary content */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Show only the content within the print area */
+  #visitsTable, #visitsTable * {
+    visibility: visible;
+  }
+
+  h2 {
+    visibility: visible;
+  }
+
+  /* Prevent breaking table rows across pages */
+  table {
+    page-break-inside: auto;
+  }
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+}
